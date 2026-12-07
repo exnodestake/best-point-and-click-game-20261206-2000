@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emberwick Light — a point and click game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="topbar">
+    <span id="title">EMBERWICK LIGHT</span>
+    <span id="objective"></span>
+    <span id="topbtns">
+      <button id="mute" type="button">Sound: on</button>
+      <button id="restart" type="button">Restart</button>
+    </span>
+  </div>
+  <div id="hover-label"></div>
+  <div id="dialogue"><span id="speaker"></span><span id="line"></span><span id="hint"></span></div>
+  <div id="inventory" aria-label="Inventory"></div>
+  <div id="toast"></div>
+  <div id="win">
+    <div id="win-card">
+      <h1>THE LIGHT IS BACK</h1>
+      <p>The great lamp burns steady, and out on the black water the ship turns away from the rocks. Old Maren is already asleep by the fire — she was never worried. Not really.</p>
+      <p class="win-stats">Time <span id="win-time"></span> &middot; Clicks <span id="win-clicks"></span></p>
+      <button id="play-again" type="button">Play again</button>
+    </div>
+  </div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/state.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/actions.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
